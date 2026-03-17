@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Caio 👋
 
-<!--
-**caiocruzw/caiocruzw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Formado em Administração  
+💻 Estudando Desenvolvimento Web  
+🚀 Em transição para a área de tecnologia  
 
-Here are some ideas to get you started:
+## 📚 Atualmente estudando
+- HTML
+- CSS
+- Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos
+Em breve meus primeiros projetos estarão aqui.
+
+## 📫 Contato
+LinkedIn: (seu linkedin)](https://www.linkedin.com/in/caio-cruz-094a98186/)
