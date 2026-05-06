@@ -2,7 +2,6 @@
 
 🎓 Formado em Administração  
 💻 Estudando Desenvolvimento Web  
-🚀 Em transição para a área de tecnologia  
 
 ## 📚 Atualmente estudando
 - HTML
