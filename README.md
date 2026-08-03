@@ -12,4 +12,4 @@
 Em breve meus primeiros projetos estarão aqui.
 
 ## 📫 Contato
-LinkedIn:(https://www.linkedin.com/in/caio-cruz-094a98186/)
+LinkedIn: (https://www.linkedin.com/in/caio-cruz-094a98186/)
